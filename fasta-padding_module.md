@@ -8,7 +8,7 @@ This script allows you to add trailing gaps to your fasta file input.
 
 ##### Input
 
-* Fasta file: Unalign sequences in fasta format. Any UPAC character is allowed.
+* Fasta file: Unalign sequences in fasta format. Any IUPAC character is allowed.
 
 ##### Output
 
